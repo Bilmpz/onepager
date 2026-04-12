@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  background: #10182b;
+  color: #eaf0fa;
+  font-family: 'Roboto', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background-image:
+    linear-gradient(0deg, rgba(60,100,180,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(60,100,180,0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+  font-size: 15px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.kode-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 4vw;
+}
+
+.privat-kode {
+  width: 100%;
+  max-width: 1050px;
+  background: rgba(26,34,51,0.82);
+  border-radius: 14px;
+  padding: 38px 34px;
+  color: #b3c2d6;
+  box-shadow: 0 2px 18px #0002;
+  animation: hop-frem 0.9s cubic-bezier(.7,-0.5,.3,1.5) both;
+  opacity: 0;
+}
+
+.privat-kode-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(111,163,255,0.10);
+  border: 1px solid rgba(111,163,255,0.18);
+  color: #6fa3ff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.privat-kode-titel {
+  margin: 0 0 14px 0;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #6fa3ff;
+}
+
+.privat-kode-beskrivelse {
+  margin: 0;
+  max-width: 760px;
+  font-size: 19px;
+  line-height: 1.7;
+  color: #b3c2d6;
+}
+
+.privat-kode-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.info-boks {
+  background: rgba(26,34,51,0.7);
+  border-radius: 14px;
+  padding: 18px 16px;
+  box-shadow: 0 2px 18px #0002;
+  min-height: 44px;
+  transition: background-color 0.2s ease;
+}
+
+.info-boks:hover {
+  background-color: #172139;
+}
+
+.info-boks h2 {
+  margin: 0 0 10px 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #6fa3ff;
+}
+
+.info-boks p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #b3c2d6;
+}
+
+.privat-kode-knapper {
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.knap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.knap-primar {
+  background: #6fa3ff;
+  color: #10182b;
+}
+
+.knap-primar:hover {
+  background: #8bb5ff;
+}
+
+.knap-sekundar {
+  background: rgba(26,34,51,0.7);
+  color: #eaf0fa;
+  border: 1px solid rgba(111,163,255,0.16);
+}
+
+.knap-sekundar:hover {
+  background-color: #172139;
+}
+
+@media (max-width: 900px) {
+  .privat-kode-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .privat-kode {
+    padding: 26px 18px;
+  }
+
+  .privat-kode-titel {
+    font-size: 32px;
+  }
+
+  .privat-kode-beskrivelse {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 800px) {
+  .kode-wrapper {
+    padding: 18px 2vw;
+  }
+
+  .info-boks {
+    padding: 10px 8px;
+    border-radius: 10px;
+  }
+}
+
+@keyframes hop-frem {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-10px) scale(1.03);
+  }
+  80% {
+    transform: translateY(2px) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
